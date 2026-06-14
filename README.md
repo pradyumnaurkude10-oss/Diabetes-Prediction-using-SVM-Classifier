@@ -19,6 +19,7 @@ NumPy
 Pandas
 Scikit-learn
 Jupyter Notebook
+AI Tools- ChatGTP
 
 
 Dataset: The project uses the PIMA Indians Diabetes Dataset containing medical diagnostic measurements such as:
